@@ -8,6 +8,10 @@
 
 ## Heading 2
 
+For more information, contact the Big Kahuna [bigkahuna1221@outlook.com](mailto:bigkahuna12221@outlook.com).
+
+
+
 ### Heading 3
 
 Welcome to the portfolio wiki!
