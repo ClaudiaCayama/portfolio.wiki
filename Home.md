@@ -1,4 +1,7 @@
 # Heading 1
+![image]
+
+## Heading 2
 
 | **Information type** | **Description** |
  --- | ---
@@ -6,7 +9,7 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Heading 2
+### Heading 3
 
 For more information, contact the Big Kahuna [bigkahuna1221@outlook.com](mailto:bigkahuna12221@outlook.com).
 
