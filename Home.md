@@ -1,5 +1,5 @@
 # Heading 1
-![image](https://github.com/ClaudiaCayama/DMT.png)
+![image](https://github.com/ClaudiaCayama/portfolio/blob/main/DMT.png)
 
 ## Heading 2
 
